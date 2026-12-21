@@ -1,47 +1,28 @@
-# RYZE FENIX ULTIMATE — Sitio web
+RYZE FENIX ULTIMATE — PAQUETE V2
 
-## Archivos
-- `index.html`: estructura y secciones de la web.
-- `styles.css`: diseño responsive rojo/negro estilo anime y gaming.
-- `app.js`: genera tarjetas, reproductores y clips desde la configuración.
-- `site-config.js`: configuración sencilla para añadir creadores y videos.
-- `assets/ryze-fenix-logo.jpg`: logo enviado para el proyecto.
+CONTENIDO
+- index.html: web principal, ahora con sección Licencias.
+- styles.css: diseño rojo/negro adaptable a móviles.
+- app.js: tarjetas de creadores, reproductores Twitch y espacios de clips.
+- site-config.js: configuración de creadores y enlaces.
+- assets/ryze-fenix-logo.jpg: logo enviado para este proyecto.
+- LICENSE-PERMANENTE.txt: términos de uso permanente del código original incluido.
+- AUTORIZACIONES-CREADORES.txt: plantilla para documentar permisos individuales.
+- README.txt: esta guía.
 
-## Publicar
-1. Descomprime el ZIP.
-2. Sube el contenido de la carpeta `ryze_fenix_ultimate` a la raíz de tu hosting o repositorio.
-3. Si usas Cloudflare Pages/Workers con archivos estáticos, publica todos los archivos manteniendo la carpeta `assets`.
-4. Abre la web desde el dominio final.
+LICENCIA
+El código original incluido se entrega para uso, modificación y publicación sin vencimiento, según LICENSE-PERMANENTE.txt. No requiere suscripción, activación ni clave.
+Esto no concede automáticamente derechos sobre obras, videos, música, logos o marcas de terceros.
 
-## Importante sobre los reproductores
-- Twitch requiere que el dominio donde publiques la web esté permitido como `parent`. El reproductor construye ese parámetro automáticamente. Si usas un dominio de prueba o subdominio distinto, prueba desde el dominio final.
-- Los perfiles de TikTok e Instagram no ofrecen un reproductor universal de feed completo. Para insertar clips, añade el enlace de un video individual en `embedUrl` dentro de `site-config.js`.
-- Para YouTube, `embedUrl` puede ser `https://www.youtube.com/embed/ID_DEL_VIDEO`. Los enlaces de canal sirven como acceso al perfil, pero no son un ID de video.
-- Algunos sitios pueden bloquear la carga dentro de iframes por sus políticas de seguridad.
+CREADORES
+Los perfiles y enlaces de ELTRUENOZ y TEMIBL3 se incluyen como enlaces públicos proporcionados para el sitio. No se presume que hayan autorizado la descarga, edición, redistribución o re-subida de sus contenidos.
+Antes de reutilizar clips, música, logos o material fuera de los reproductores oficiales, documenta la autorización en AUTORIZACIONES-CREADORES.txt.
 
-## Añadir un creador
-En `site-config.js`, dentro de `creators`, copia un objeto como este:
-```js
-{
-  id: "nuevo-creador",
-  name: "NOMBRE",
-  tag: "STREAMER",
-  bio: "Descripción breve.",
-  avatar: "assets/logo-creador.png",
-  socials: [
-    { label: "TWITCH", url: "https://www.twitch.tv/canal" },
-    { label: "YOUTUBE", url: "https://www.youtube.com/@canal" }
-  ],
-  twitch: "canal"
-}
-```
-Sube también su imagen a `assets/`. Si no tienes avatar propio, deja `avatar: ""` y se usará el logo del sitio.
+REPRODUCTORES
+- Twitch: requiere que el dominio donde se publique esté permitido por Twitch; el reproductor configura el parámetro parent con el hostname actual.
+- TikTok e Instagram: los perfiles no equivalen a un embed de video. Para mostrar clips concretos se necesita una URL de video individual y un embed permitido por la plataforma.
+- YouTube: para insertar un video usa https://www.youtube.com/embed/ID_DEL_VIDEO.
+- Los servicios externos pueden cambiar sus políticas o bloquear iframes.
 
-## Añadir un clip
-En `clips`, configura:
-```js
-{ title: "MI CLIP", platform: "YOUTUBE SHORTS",
-  url: "https://www.youtube.com/shorts/ID",
-  embedUrl: "https://www.youtube.com/embed/ID" }
-```
-Para TikTok, usa el enlace oficial de inserción del video individual cuando esté disponible.
+PUBLICACIÓN
+Sube todos los archivos y conserva la carpeta assets. No cambies los nombres de archivos referenciados sin actualizar el HTML/CSS/JS.
