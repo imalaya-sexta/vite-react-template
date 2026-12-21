@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="RYZE FENIX ULTIMATE: anime, AMV, gaming, streams, clips y creadores de contenido.">
+  <title>RYZE FENIX ULTIMATE | Anime • Gaming • Streams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio">
+      <img src="assets/ryze-fenix-logo.jpg" alt="RYZE FENIX ULTIMATE">
+      <span><b>RYZE FENIX</b><small>ULTIMATE NETWORK</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#creadores">Creadores</a><a href="#directos">Directos</a><a href="#clips">Clips</a>
+      <a href="#anime">Anime & AMV</a><a href="#redes">Redes</a>
+    </nav>
+    <a class="nav-cta" href="https://linkfly.to/RedesRed166" target="_blank" rel="noopener">MIS REDES ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><i></i> ANIME · GAMING · STREAMS · CREATORS</div>
+        <h1>RYZE FENIX<br><span>ULTIMATE</span></h1>
+        <p class="hero-copy">UN UNIVERSO. MUCHAS SEÑALES.<br>Directos, anime, AMV, clips y creadores reunidos en un solo lugar.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#creadores">EXPLORAR CREADORES <b>↗</b></a>
+          <a class="btn btn-ghost" href="https://linkfly.to/RedesRed166" target="_blank" rel="noopener">TODAS MIS REDES</a>
+        </div>
+        <div class="hero-status"><span class="pulse"></span> NETWORK ONLINE <span class="status-line"></span> EST. 166</div>
+      </div>
+      <div class="hero-logo"><img src="assets/ryze-fenix-logo.jpg" alt="Logo RYZE FENIX ULTIMATE"></div>
+      <div class="hero-bottom"><span>RFU // 001</span><span>FOLLOW THE SIGNAL</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section linkfly-section" id="redes">
+      <div class="section-heading">
+        <div><span class="kicker">CENTRO DE CONEXIONES</span><h2>TODO COMIENZA <em>AQUÍ</em></h2></div>
+        <span class="section-index">01 / NETWORK</span>
+      </div>
+      <div class="linkfly-panel">
+        <div class="linkfly-mark">166</div>
+        <div class="linkfly-text"><span class="kicker">ROJO166 · REDES OFICIALES</span><h3>Todas mis plataformas en un solo lugar.</h3><p>Accede a mis canales, comunidades y contenido desde mi enlace principal.</p></div>
+        <a class="btn btn-red" href="https://linkfly.to/RedesRed166" target="_blank" rel="noopener">ABRIR LINKFLY ↗</a>
+      </div>
+    </section>
+
+    <section class="section" id="creadores">
+      <div class="section-heading">
+        <div><span class="kicker">NUEVAS VOCES · NUEVAS SEÑALES</span><h2>CREADORES DE <em>CONTENIDO</em></h2><p class="section-desc">Descubre sus canales, entra a sus comunidades y reproduce sus directos.</p></div>
+        <span class="section-index">02 / CREATORS</span>
+      </div>
+      <div id="creator-grid" class="creator-grid"></div>
+      <div class="future-note"><span>＋</span><div><b>¿QUIERES SUMAR OTRO CREADOR?</b><p>La web está preparada para ampliar esta comunidad. Añade nuevos perfiles desde <code>site-config.js</code>.</p></div></div>
+    </section>
+
+    <section class="section live-section" id="directos">
+      <div class="section-heading">
+        <div><span class="kicker">LIVE CENTER</span><h2>DIRECTOS <em>EN VIVO</em></h2><p class="section-desc">Reproductores integrados. Si un canal no está transmitiendo, podrás abrir su perfil.</p></div>
+        <span class="section-index">03 / LIVE</span>
+      </div>
+      <div class="live-grid" id="live-grid"></div>
+    </section>
+
+    <section class="section" id="clips">
+      <div class="section-heading">
+        <div><span class="kicker">MOMENTOS DESTACADOS</span><h2>CLIPS & <em>SHORTS</em></h2><p class="section-desc">TikTok, YouTube Shorts e Instagram Reels en formato vertical.</p></div>
+        <span class="section-index">04 / SHORT FORM</span>
+      </div>
+      <div class="clip-grid" id="clip-grid"></div>
+      <p class="hint">Los perfiles se muestran desde ahora. Para reproducir un clip concreto, agrega su URL individual en <code>site-config.js</code>; las plataformas no permiten insertar todos los feeds de perfil en un único reproductor universal.</p>
+    </section>
+
+    <section class="section anime-section" id="anime">
+      <div class="section-heading">
+        <div><span class="kicker">CREATIVE ZONE</span><h2>ANIME <em>& AMV</em></h2><p class="section-desc">Ediciones, historias, escenas épicas y universos cinematográficos.</p></div>
+        <span class="section-index">05 / ANIME</span>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-one"><span>01 / AMV</span><div><h3>ANIME<br>EDITS</h3><p>Montajes y escenas con energía cinematográfica.</p><a href="#clips">EXPLORAR CLIPS ↗</a></div></article>
+        <article class="feature-card feature-two"><span>02 / GAMING</span><div><h3>GAMING<br>UNIVERSE</h3><p>Partidas, retos, gameplays y momentos inolvidables.</p><a href="#directos">VER DIRECTOS ↗</a></div></article>
+        <article class="feature-card feature-three"><span>03 / COMMUNITY</span><div><h3>CREATOR<br>VERSE</h3><p>Una comunidad de creadores que sigue creciendo.</p><a href="#creadores">CONOCER CREADORES ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="join">
+      <div class="join-glow"></div><span class="kicker">THE SIGNAL IS YOURS</span>
+      <h2>ÚNETE AL<br><em>UNIVERSO RYZE</em></h2>
+      <p>Sigue los canales oficiales y no te pierdas ningún directo, clip o estreno.</p>
+      <a class="btn btn-red" href="https://linkfly.to/RedesRed166" target="_blank" rel="noopener">ENTRAR A MIS REDES ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#inicio">RYZE FENIX ULTIMATE</a><span>ANIME · GAMING · CREATORS</span><span>© <span id="year"></span> RFU NETWORK</span></footer>
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
